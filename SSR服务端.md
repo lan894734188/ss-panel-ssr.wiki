@@ -1,0 +1,1 @@
+服务端的wiki https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup(manyuser-with-mysql)
