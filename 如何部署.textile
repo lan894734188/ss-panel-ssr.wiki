@@ -1,1 +1,21 @@
-首先你需要一个LNMP环境</br>
+首先你需要一个LNMP环境 当然需要redis</br>
+移动到站点根目录
+git clone https://github.com/lan894734188/ss-panel-ssr.git
+curl -sS https://getcomposer.org/installer | php
+php composer.phar  install
+cd ss-panel-ssr
+cp .env.example .env
+chmod -R 777 storage/
+
+然后修.env文件
+
+修改vhost的nginx配置文件
+/data/wwwroot/站点目录/ss-panel-ssr/public
+ #URL重写
+location / {  
+    try_files $uri $uri/ /index.php$is_args$args;
+}
+
+别忘了重载nginx配置
+
+最后导入数据库文件到数据库
