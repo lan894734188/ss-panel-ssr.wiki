@@ -1,9 +1,9 @@
 首先你需要一个LNMP环境 当然需要redis</br>
 移动到站点根目录
 git clone https://github.com/lan894734188/ss-panel-ssr.git
+cd ss-panel-ssr
 curl -sS https://getcomposer.org/installer | php
 php composer.phar  install
-cd ss-panel-ssr
 cp .env.example .env
 chmod -R 777 storage/
 
