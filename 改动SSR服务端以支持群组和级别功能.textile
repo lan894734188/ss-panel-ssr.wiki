@@ -14,3 +14,12 @@ plan->g = 群组
 plan->level = 级别
 
 别忘了注释
+
+示例 只允许群组1：
+def getKeys(key_list):
+	#return key_list
+	return key_list + ['g'] # append the column name 'plan'
+
+def isTurnOn(row):
+	#return True
+	return row['g'] == '1' # then judge here
